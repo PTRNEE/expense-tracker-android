@@ -1,6 +1,7 @@
 package com.pattarinee.smartexpensetracker.screen
 
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
@@ -11,6 +12,7 @@ import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.rememberTimePickerState
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.text.input.KeyboardType
 import com.pattarinee.smartexpensetracker.data.entity.TransactionEntity
 import com.pattarinee.smartexpensetracker.ui.viewmodel.AccountViewModel
 import com.pattarinee.smartexpensetracker.ui.viewmodel.TransactionViewModel
@@ -145,6 +147,7 @@ fun TransferScreen(
             value = amount,
             onValueChange = { amount = it },
             label = { Text("Amount") },
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
             modifier = Modifier.fillMaxWidth()
         )
 

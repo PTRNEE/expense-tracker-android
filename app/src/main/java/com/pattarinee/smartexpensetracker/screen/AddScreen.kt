@@ -3,10 +3,8 @@ package com.pattarinee.smartexpensetracker.screen
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.pattarinee.smartexpensetracker.navigation.Screen
 
 @Composable
 fun AddScreen(

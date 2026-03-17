@@ -8,18 +8,11 @@ data class TransactionEntity(
 
     @PrimaryKey(autoGenerate = true)
     val id: Int = 0,
-
     val title: String,
-
     val amount: Double,
-
     val type: String, // income expense transfer
-
     val categoryId: Int?,
-
     val accountId: Int,
-
     val toAccountId: Int?,
-
     val date: Long
 )
